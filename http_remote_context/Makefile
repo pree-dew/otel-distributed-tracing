@@ -26,6 +26,3 @@ clean:
 build:
 	go build -o server main.go
 	go build -o client client.go
-
-test:
-	go test ./...
